@@ -1,4 +1,5 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { GoatCounter } from './components/GoatCounter'
 import { Layout } from './components/Layout'
 import { ScrollToTop } from './components/ScrollToTop'
 import { SeoHead } from './components/SeoHead'
@@ -20,6 +21,7 @@ export default function App() {
   return (
     <BrowserRouter basename={basename || undefined}>
       <SeoHead />
+      <GoatCounter />
       <ScrollToTop />
       <Routes>
         <Route element={<Layout />}>
