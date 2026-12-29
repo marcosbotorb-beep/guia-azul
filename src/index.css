@@ -737,6 +737,91 @@ h3 {
   background: #f4e7c8;
 }
 
+.about-contact {
+  margin: 24px 0 0;
+}
+
+.contact-form {
+  display: grid;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.contact-field label,
+.contact-check label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid #b7c5c8;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.contact-field textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contact-check {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px;
+  align-items: start;
+}
+
+.contact-check input {
+  width: 22px;
+  height: 22px;
+  margin-top: 4px;
+}
+
+.contact-check label {
+  margin: 0;
+  font-weight: 600;
+}
+
+.contact-privacy {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.contact-honey {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.contact-success,
+.contact-error {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-radius: 14px;
+}
+
+.contact-success {
+  background: var(--sage);
+}
+
+.contact-error {
+  background: var(--danger-soft);
+}
+
+.button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
 .heart-block p {
   margin-bottom: 0;
   font-size: 1.12rem;

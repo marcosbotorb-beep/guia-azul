@@ -7,6 +7,7 @@ import { AboutPage } from './pages/AboutPage'
 import { AidsPage } from './pages/AidsPage'
 import { ArticlePage } from './pages/ArticlePage'
 import { AskPage } from './pages/AskPage'
+import { ContactPage } from './pages/ContactPage'
 import { CoursesPage } from './pages/CoursesPage'
 import { HomePage } from './pages/HomePage'
 import { NotFoundPage } from './pages/NotFoundPage'
@@ -37,6 +38,7 @@ export default function App() {
           <Route path="/asistente" element={<AskPage />} />
           <Route path="/sobre-mi" element={<AboutPage />} />
           <Route path="/sobre-este-proyecto" element={<AboutPage />} />
+          <Route path="/contacto" element={<ContactPage />} />
           <Route path="/articulos/:slug" element={<ArticlePage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>

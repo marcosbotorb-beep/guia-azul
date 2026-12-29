@@ -117,6 +117,12 @@ function staticRoutes(): PublicRoute[] {
       description:
         'Marcos Rodríguez, desde Canarias, cuenta por qué creó Guía Azul en Familia.',
     },
+    {
+      path: '/contacto',
+      title: `Contacto | ${SITE_NAME}`,
+      description:
+        'Escríbeme si tienes una duda, una idea o quieres contar tu experiencia. Esta web es gratuita y altruista.',
+    },
   ]
 }
 

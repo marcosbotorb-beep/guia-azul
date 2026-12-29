@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 
 type GoatCounterApi = {
-  count?: (vars?: { path?: string }) => void
+  count?: (vars?: { path?: string; event?: boolean }) => void
 }
 
 declare global {

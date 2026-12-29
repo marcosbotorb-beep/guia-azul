@@ -82,6 +82,12 @@ export const PUBLIC_ROUTES: PublicRoute[] = [
     description:
       'Marcos Rodríguez, desde Canarias, cuenta por qué creó Guía Azul en Familia.',
   },
+  {
+    path: '/contacto',
+    title: `Contacto | ${SITE_NAME}`,
+    description:
+      'Escríbeme si tienes una duda, una idea o quieres contar tu experiencia. Esta web es gratuita y altruista.',
+  },
   ...ARTICLES.map((article) => ({
     path: `/articulos/${article.slug}`,
     title: `${article.title} | ${SITE_NAME}`,

@@ -70,6 +70,7 @@ export const LEARN_NAV = [
 export const EXTRA_NAV = [
   { path: '/pregunta', title: 'Pregunta', shortTitle: 'Pregunta' },
   { path: '/sobre-mi', title: 'Sobre mí', shortTitle: 'Sobre mí' },
+  { path: '/contacto', title: 'Contacto', shortTitle: 'Contacto' },
 ] as const
 
 export const CATEGORY_LABEL: Record<Exclude<SectionInfo['id'], 'recursos'>, string> = {

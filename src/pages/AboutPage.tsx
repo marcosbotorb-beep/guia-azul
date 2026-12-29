@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { ABOUT, AUTHOR_NAME } from '../data/site'
 import { assetUrl } from '../lib/asset'
 
@@ -23,6 +24,12 @@ export function AboutPage() {
         <h2 id="corazon-titulo">{ABOUT.heartLead}</h2>
         <p>{ABOUT.heartBody}</p>
       </aside>
+
+      <p className="about-contact">
+        <Link className="button" to="/contacto">
+          Escríbeme
+        </Link>
+      </p>
     </div>
   )
 }
