@@ -25,6 +25,7 @@ export function SeoHead() {
     const route = findPublicRoute(pathname) ?? NOT_FOUND_ROUTE
     const canonicalPath = route.path === '/404' ? pathname : route.path
     const canonical = `${siteUrl()}${canonicalPath === '/' ? '/' : canonicalPath}`
+    const image = `${siteUrl()}/og.jpg`
 
     document.title = route.title
     upsertMeta(
@@ -54,6 +55,20 @@ export function SeoHead() {
       },
       route.description,
     )
+    upsertMeta(
+      'meta[property="og:image"]',
+      () => {
+        const meta = document.createElement('meta')
+        meta.setAttribute('property', 'og:image')
+        return meta
+      },
+      image,
+    )
+
+    const twitterImage = document.head.querySelector(
+      'meta[name="twitter:image"]',
+    )
+    if (twitterImage) twitterImage.setAttribute('content', image)
 
     let link = document.head.querySelector('link[rel="canonical"]')
     if (!link) {

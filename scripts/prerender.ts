@@ -134,6 +134,7 @@ function applyMeta(
   const title = escapeHtml(route.title)
   const description = escapeHtml(route.description)
   const canonical = escapeHtml(canonicalFor(canonicalPath))
+  const image = escapeHtml(`${siteUrl}/og.jpg`)
 
   let next = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${title}</title>`)
   next = next.replace(
@@ -178,6 +179,25 @@ function applyMeta(
     next = next.replace(
       '</head>',
       `    <meta property="og:url" content="${canonical}" />\n  </head>`,
+    )
+  }
+
+  if (next.includes('property="og:image"')) {
+    next = next.replace(
+      /<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/,
+      `<meta property="og:image" content="${image}" />`,
+    )
+  } else {
+    next = next.replace(
+      '</head>',
+      `    <meta property="og:image" content="${image}" />\n  </head>`,
+    )
+  }
+
+  if (next.includes('name="twitter:image"')) {
+    next = next.replace(
+      /<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/,
+      `<meta name="twitter:image" content="${image}" />`,
     )
   }
 
